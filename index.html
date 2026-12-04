@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Grand Theft Delivery: Bengaluru</title>
+  <meta name="description" content="A top-down open-world parody game about Flipkart Minutes delivery riders in Bengaluru, built around the latest Flipkart headlines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="ticker"><div class="label">📻 FLIP FM 98.3</div><div class="track"><span id="tickerText"></span></div></div>
+
+  <div id="title" class="screen">
+    <div class="title-card">
+      <div class="logo">
+        <span class="l1">GRAND THEFT</span>
+        <span class="l2">DELIVERY</span>
+        <span class="l3">BENGALURU</span>
+      </div>
+      <p class="tag">A Flipkart-themed open-world parody · 10-minute delivery war · ESOPs · IPO drama · CEO change</p>
+      <div class="menu">
+        <button class="btn big hidden" id="btnContinue">Continue</button>
+        <button class="btn big" id="btnNew">New Game</button>
+      </div>
+      <div class="keys">
+        <span><kbd>WASD</kbd> move / drive</span><span><kbd>F</kbd> enter / exit</span><span><kbd>Space</kbd> punch / handbrake</span>
+        <span><kbd>Q</kbd>/click throw parcel</span><span><kbd>E</kbd> interact</span><span><kbd>M</kbd> map</span><span><kbd>P</kbd> phone</span>
+      </div>
+      <p class="fine">Unofficial fan-made parody. Not affiliated with or endorsed by Flipkart, Walmart, Rockstar Games or any company mentioned. Rival brands are fictional. News items reflect public reports from early December 2026.</p>
+    </div>
+  </div>
+
+  <div id="tutorial" class="hidden"></div>
+
+  <div id="phone" class="hidden">
+    <div class="phone-frame">
+      <div class="phone-top"><span>FlipPhone</span><button id="phoneClose">✕</button></div>
+      <div class="tabs">
+        <button data-tab="missions">Missions</button><button data-tab="stats">Stats</button><button data-tab="news">News</button><button data-tab="controls">Controls</button><button data-tab="settings">⚙</button>
+      </div>
+      <div id="phoneBody"></div>
+    </div>
+  </div>
+
+  <div id="mapScreen" class="hidden">
+    <div class="map-head"><b>NAMMA BENGALURU</b><span>
+      <i style="background:#ffe11b"></i>Story <i style="background:#2874f0"></i>Minutes store <i style="background:#ff006e"></i>Paint &amp; Pray
+      <i style="background:#c08552"></i>Chai <i style="background:#4361ee"></i>Police <i style="background:#fff"></i>Hospital / You</span>
+      <button id="mapClose">✕</button></div>
+    <canvas id="mapCanvas"></canvas>
+  </div>
+
+  <div id="touch" class="hidden">
+    <div id="joy"><div id="joyKnob"></div></div>
+    <div class="tbtns">
+      <button data-btn="enter">F<br><small>get in</small></button>
+      <button data-btn="action">✊<br><small>punch / brake</small></button>
+      <button data-btn="throw">📦<br><small>throw</small></button>
+      <button data-btn="interact">E<br><small>use</small></button>
+      <button data-btn="sprint">🏃<br><small>sprint</small></button>
+      <button data-btn="horn">📯<br><small>horn</small></button>
+      <button data-btn="map">🗺</button>
+      <button data-btn="phone">📱</button>
+    </div>
+  </div>
+
+  <script src="js/util.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/entities.js"></script>
+  <script src="js/missions.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
